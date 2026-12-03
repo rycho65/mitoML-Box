@@ -6,7 +6,7 @@ requirements and `PLAN.md` for current progress.
 **Status:** skeleton. Data intake works (folder scan and file/ZIP upload); all
 other pages are static placeholders.
 
-## Setup (Python 3.12)
+## Setup (Python 3.11 or 3.12)
 
 ```bash
 bash scripts/setup_env.sh
@@ -16,10 +16,14 @@ source .venv/bin/activate
 or manually:
 
 ```bash
-python3.12 -m venv .venv
+python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 ```
+
+On Windows: `py -3.11 -m venv .venv`, then `.venv\Scripts\activate`.
+
+Tested with Python 3.11. Python 3.13+ is not supported yet.
 
 ## Run
 

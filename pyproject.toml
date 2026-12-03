@@ -2,11 +2,11 @@
 name = "mitoml-box"
 version = "0.1.0"
 description = "Local-first microscopy analysis studio (Streamlit)."
-requires-python = ">=3.12,<3.13"
+requires-python = ">=3.11,<3.13"
 
 [tool.ruff]
 line-length = 100
-target-version = "py312"
+target-version = "py311"
 extend-exclude = [".venv", "data"]
 
 [tool.ruff.lint]

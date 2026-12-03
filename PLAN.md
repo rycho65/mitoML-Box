@@ -5,7 +5,7 @@ as scoped by the owner: a project skeleton to pair-program on.
 
 ## Phase 0 — Skeleton (this phase)
 
-- [x] Python 3.12 virtual environment, pinned `requirements.txt` / `requirements-dev.txt`
+- [x] Python 3.11 virtual environment (3.12 also supported), pinned `requirements.txt` / `requirements-dev.txt`
 - [x] `pyproject.toml` with Ruff and pytest configuration
 - [x] Configurable storage layout (`core/config.py`, `MITOML_DATA_DIR`, `MITOML_DATASET_ROOTS`)
 - [x] **Working data intake**: scan a folder on the host, or upload files / a ZIP
@@ -28,7 +28,7 @@ as scoped by the owner: a project skeleton to pair-program on.
 
 ## Assumptions
 
-- Python 3.12 (spec allows 3.11 or 3.12).
+- Python 3.11 (spec allows 3.11 or 3.12; the owner already has 3.11). Pins also install on 3.12.
 - Pages are wired with `st.navigation` from `app.py`; page files live in `app_pages/` (not `pages/`, which Streamlit would auto-list).
 - The app may only read folders under the configured dataset roots
   (`data/datasets`, `data/uploads`, plus `MITOML_DATASET_ROOTS`).
