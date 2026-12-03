@@ -8,7 +8,7 @@ Primary analyses: (1) feature-versus-grade/metadata exploration, (2) PCA, includ
 
 ## 2. MVP stack and deployment
 
-- Python 3.11 or 3.12; choose one supported version and document it.
+- Python 3.11, 3.12 or 3.13 (owner decision: 3.13 added because it is the owner's installed version); document the tested versions.
 - Streamlit for UI; Pandas, NumPy, SciPy, scikit-image and tifffile/Pillow as appropriate; scikit-learn for modeling; Plotly for interactive plots and Matplotlib for static publication-ready exports; pytest and Ruff.
 - Local filesystem for original datasets, extracted tables, parsing templates and saved runs. No external database or LLM API. Use pathlib and configurable storage roots.
 - Local lab computer or trusted lab server is the default. A simple local command (`streamlit run app.py`) must work after dependency installation. Document optional LAN access and the need for institution-approved access controls before sharing. No public unauthenticated deployment or real lab data in agent cloud environments. Render is optional future deployment, not local hosting; persistent storage, upload limits, memory and access controls would need separate configuration.

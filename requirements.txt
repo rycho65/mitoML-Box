@@ -1,4 +1,4 @@
-# Runtime dependencies, pinned to the versions tested with Python 3.11 (also compatible with 3.12).
+# Runtime dependencies, pinned to the versions tested with Python 3.11 and 3.13 (3.12 also supported).
 streamlit==1.68.0
 pandas==3.1.2
 numpy==2.4.6
