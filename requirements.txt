@@ -1,0 +1,12 @@
+# Runtime dependencies, pinned to the versions tested with Python 3.12.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+scikit-learn==1.9.1
+tifffile==2026.11.26
+pillow==13.0.0
+plotly==7.2.0
+matplotlib==3.11.2
+pyarrow==26.0.1
